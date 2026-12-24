@@ -1,7 +1,8 @@
 # Ecommerce Playwright Automation
 
-Automated UI tests for an e-commerce site using Playwright.
+![Tests](https://github.com/shanmukhaamara764-ui/Ecommerce_Playwright_Automation/actions/workflows/tests.yml/badge.svg)
 
+Automated UI tests for an e-commerce site using Playwright.
 ## What is tested
 - Login
 - Product search
