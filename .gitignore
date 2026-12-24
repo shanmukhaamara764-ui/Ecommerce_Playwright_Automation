@@ -1,0 +1,12 @@
+node_modules/
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+test-results/
+playwright-report/
+allure-results/
+blob-report/
+.auth/
+.env
+.idea/
